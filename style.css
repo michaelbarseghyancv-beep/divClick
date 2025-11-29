@@ -1,0 +1,11 @@
+
+
+#divClick{
+    width: 500px;
+    height: 500px;
+    background-color: red;
+    margin: 200px auto;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
